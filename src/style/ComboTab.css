@@ -1,0 +1,132 @@
+.combo-page {
+  padding: 24px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.combo-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+/* HEADER */
+.combo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.combo-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.combo-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.combo-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.combo-sub {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* TABLE */
+.combo-scroll {
+  overflow-x: auto;
+}
+
+.combo-table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.combo-table-head {
+  background: #f9fafc;
+}
+
+.combo-table-head th {
+  font-weight: 700;
+  font-size: 14px;
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.combo-table td {
+  padding: 14px;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.combo-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* CELL */
+.combo-cell-name {
+  text-align: left;
+}
+
+.combo-thumb {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* BADGE */
+.combo-page .badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ACTION */
+.combo-action-btn {
+  background: #eef4ff;
+  color: #1d4ed8;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+}
+
+.combo-action-btn:hover {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.combo-action-toggle {
+  background: #ffecec;
+  color: #b91c1c;
+  border: 1px solid #ffc9c9;
+  border-radius: 8px;
+}
+
+.combo-action-toggle:hover {
+  background: #b91c1c;
+  color: #fff;
+}
+
+/* EMPTY */
+.combo-empty {
+  text-align: center;
+  padding: 30px;
+  color: #9ca3af;
+}

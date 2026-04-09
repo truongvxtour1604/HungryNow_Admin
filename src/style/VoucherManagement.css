@@ -1,0 +1,421 @@
+.voucher-page {
+  padding: 24px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.vou-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.vou-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.vou-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vou-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.vou-sub {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.vou-toolbar {
+  padding: 18px 24px;
+  border-bottom: 1px solid #eef0f4;
+  background: #ffffff;
+}
+
+.vou-filters {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+.vou-scroll {
+  overflow-x: auto;
+}
+
+.vou-filters select,
+.vou-filters button {
+  width: 100%;
+  height: 42px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.vou-filters button {
+  background: #eef2ff;
+  color: #0b62d0;
+}
+
+.vou-filters button:hover {
+  background: #0b62d0;
+  color: #fff;
+}
+
+/* Progress bar */
+.vou-progress {
+  height: 6px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.vou-progress-bar {
+  height: 100%;
+}
+
+.table-modern {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.table-head {
+  background: #f9fafc;
+}
+
+.table-head th {
+  font-weight: 700;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px;
+}
+
+.table-modern td {
+  padding: 14px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f0f2f5;
+  font-size: 14px;
+}
+
+.table-modern tbody tr:hover {
+  background: #f8fafc;
+}
+
+.mono {
+  font-family: monospace;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge.pending {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.badge.processing {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.badge.shipping {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.badge.delivered {
+  background: #ccfbf1;
+  color: #065f46;
+}
+
+.badge.canceled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge.muted {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.action-btn {
+  background: #eef4ff;
+  color: #1d4ed8;
+  border: 1px solid #dbeafe;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 14px;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  background: #1d4ed8;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25);
+}
+
+.action-btn-toggle {
+  background: #ffecec;
+  color: #b91c1c;
+  border: 1px solid #ffc9c9;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 14px;
+  transition: all 0.2s ease;
+}
+
+.action-btn-toggle:hover {
+  background: #b91c1c;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(185, 28, 28, 0.25);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.delivery-select {
+  min-width: 130px;
+  height: 34px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.delivery-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Voucher type colors */
+.badge.percentage {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge.fixed {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.badge.freeShipping {
+  background: #ccfbf1;
+  color: #065f46;
+}
+
+.badge.firstOrder {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge.special {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Status */
+.badge.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge.expired {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge.limit {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.range-box {
+  background: #ffffff;
+  border: 1px dashed #dbeafe;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.range-title {
+  font-weight: 600;
+  font-size: 13px;
+  color: #2563eb;
+}
+
+.range-hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* ================= MODERN MODAL ================= */
+
+.voucher-modal-modern .modal-content {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+}
+
+.modern-header {
+  border-bottom: 1px solid #f1f5f9;
+  padding: 24px 28px;
+}
+
+.modern-title {
+  font-weight: 700;
+  margin: 0;
+}
+
+.modern-sub {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.modern-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+}
+
+.modern-input {
+  border-radius: 12px !important;
+  border: 1px solid #e5e7eb !important;
+  height: 44px;
+  padding: 10px 14px;
+  transition: 0.2s;
+}
+
+.modern-input:focus {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15) !important;
+}
+
+.modern-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.modern-range {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 14px;
+}
+
+.range-inputs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.range-divider {
+  font-weight: 600;
+  color: #6366f1;
+}
+
+.range-hint-modern {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+/* PREVIEW */
+
+.preview-card-modern {
+  background: linear-gradient(135deg, #6366f1, #7c3aed);
+  color: white;
+  padding: 28px;
+  border-radius: 20px;
+  position: sticky;
+  top: 20px;
+}
+
+.preview-badge {
+  font-size: 11px;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+.preview-title-modern {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.preview-desc-modern {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-top: 6px;
+}
+
+.preview-discount-modern {
+  font-size: 36px;
+  font-weight: 800;
+  margin-top: 16px;
+}
+
+.preview-range-modern {
+  margin-top: 10px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* FOOTER */
+
+.modern-footer {
+  border-top: 1px solid #f1f5f9;
+  padding: 18px 28px;
+}
+
+.btn-primary-modern {
+  background: #6366f1;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 22px;
+  font-weight: 600;
+}
+
+.btn-primary-modern:hover {
+  background: #4f46e5;
+}
+
+.btn-cancel-modern {
+  background: #f3f4f6;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 22px;
+  font-weight: 600;
+}

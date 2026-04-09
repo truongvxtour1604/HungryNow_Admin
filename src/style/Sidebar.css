@@ -1,0 +1,19 @@
+.link {
+  text-decoration: none;
+  color: #6c757d;
+  display: block;
+  padding: 1rem 0;
+  text-align: center;
+  width: 100%;
+}
+
+.link:hover {
+  background-color: #fef3c7;
+  border-radius: 0.5rem;
+}
+
+.active {
+  color: #fe8c00 !important;
+  font-weight: bold;
+  border-radius: 0.5rem;
+}
